@@ -1,49 +1,28 @@
-# Algorithms Repository 
+# Sorting algorithms in Python
 
-Welcome to my **Algorithms Repository**! This repo contains implementations of various sorting algorithms and mathematical operations. These algorithms are fundamental to computer science and help build a deeper understanding of problem-solving and optimization techniques.
+Classic sorting algorithms and two ways to multiply matrices, written in plain Python while studying algorithms at university.
 
-### Algorithms Included
+| File | Algorithm |
+|---|---|
+| `bubble_sort.py` | Bubble sort |
+| `selection_sort.py` | Selection sort |
+| `insertion_sort.py` | Insertion sort (two versions) |
+| `shell_sort.py` | Shell sort |
+| `merge_sort.py` | Merge sort |
+| `quick_sort.py` | Quick sort |
+| `heap_sort.py` | Heap sort |
+| `matrix_multiplication_naive.py` | Matrix multiplication with three nested loops |
+| `matrix_multiplication_divide_and_conquer.py` | Recursive divide-and-conquer matrix multiplication on quadrants |
 
-- **Sorting Algorithms **  
-  - **Insertion Sort**  
-  - **Bubble Sort**  
-  - **Selection Sort**  
-  - **Quick Sort**  
-  - **Merge Sort**  
-  - **Heap Sort**  
-  - **Shell Sort**
+## Run
 
-- **Mathematical Algorithms **  
-  - **Matrix Multiplication**
+Each file is a standalone script with an example input:
 
----
+```bash
+python merge_sort.py
+```
 
-### What I Learned
+## References
 
-I learned these algorithms through my **university coursework**, as well as from **YouTube** tutorials and the book **_Grokking Algorithms, Second Edition_**. These resources helped me understand both the theoretical concepts and practical applications of these algorithms, along with their time complexities.
-
----
-
-### References
-
-- **Grokking Algorithms, Second Edition**  
-  **Aditya Bhargava**  
-  _Published by Manning Publications_  
-  [Read More](https://www.oreilly.com/library/view/grokking-algorithms-second/9781633438538VE/)
-
----
-
-### How to Use the Repository
-
-1. **Clone the repository** to your local machine:
-   ```bash
-   git clone https://github.com/LilithMnatsakanyan/Algorithms_1.git
-   cd Algorithms_1
-   ```
-
-2. **Run the script** for the specific algorithm you want to test (e.g., `insertion_sort.py` or `quick_sort.py`):
-   ```bash
-   python insertion_sort.py
-   ```
-
-Each algorithm is implemented in **Python**. You can modify the input data to test them with different datasets and explore the performance of each algorithm with varying input sizes. It’s a great way to experiment and deepen your understanding of algorithmic concepts!
+- University algorithms course
+- Aditya Bhargava, *Grokking Algorithms*, 2nd edition (Manning)
