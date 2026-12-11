@@ -1,10 +1,10 @@
-# **Algorithms Repository 📚💻**
+# Algorithms Repository 
 
 Welcome to my **Algorithms Repository**! This repo contains implementations of various sorting algorithms and mathematical operations. These algorithms are fundamental to computer science and help build a deeper understanding of problem-solving and optimization techniques.
 
-### **🔍 Algorithms Included**
+### Algorithms Included
 
-- **Sorting Algorithms 📊**  
+- **Sorting Algorithms **  
   - **Insertion Sort**  
   - **Bubble Sort**  
   - **Selection Sort**  
@@ -13,27 +13,27 @@ Welcome to my **Algorithms Repository**! This repo contains implementations of v
   - **Heap Sort**  
   - **Shell Sort**
 
-- **Mathematical Algorithms ➗**  
+- **Mathematical Algorithms **  
   - **Matrix Multiplication**
 
 ---
 
-### **📖 What I Learned**
+### What I Learned
 
 I learned these algorithms through my **university coursework**, as well as from **YouTube** tutorials and the book **_Grokking Algorithms, Second Edition_**. These resources helped me understand both the theoretical concepts and practical applications of these algorithms, along with their time complexities.
 
 ---
 
-### **🔗 References**
+### References
 
 - **Grokking Algorithms, Second Edition**  
   **Aditya Bhargava**  
   _Published by Manning Publications_  
-  [Read More 📘](https://www.oreilly.com/library/view/grokking-algorithms-second/9781633438538VE/)
+  [Read More](https://www.oreilly.com/library/view/grokking-algorithms-second/9781633438538VE/)
 
 ---
 
-### **🛠️ How to Use the Repository**
+### How to Use the Repository
 
 1. **Clone the repository** to your local machine:
    ```bash
